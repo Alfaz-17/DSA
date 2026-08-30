@@ -10,17 +10,25 @@ int main(){
 
     vector<int> arr(n);
 
-    for(int i = 0; i > n; i++){
+    for(int i = 0; i <  n; i++){
         cin>>arr[i];
     }
 
 
-    cout<<"Reverse  Array is "<<endl;
 
     for(int i = 0; i < n/2; i++){
-        std::swap(arr[i],arr[n-i-1]);
-    }
+        swap(arr[i],arr[n-i-1]);
 
+    }
+       
+    
+    
+      cout<<"Reverse  Array is "<<endl;
+
+
+      for(int i = 0; i < n; i++){
+        cout << arr[i] << " ";
+    }
 
 
     return 0;
